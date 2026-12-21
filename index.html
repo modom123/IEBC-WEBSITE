@@ -1,5 +1,8 @@
 <!DOCTYPE html>
 <!--
+  UPDATED   : 2026-12-21_1640 UTC — Portfolio: added Social Optimize (socialoptimize.com, social media
+              marketing for small businesses) to the home-page section and Portfolio page, and a new
+              "Marketing & Social Media Agencies" industry card that shows it.
   UPDATED   : 2026-12-21_1628 UTC — Portfolio: added Handled Services LLC (AI-run home & business services,
               handledsvc.com) to the home-page section and the Portfolio page; grid is now 2 x 2.
               Industries: each industry card now names its portfolio company (3 Lakes Logistics,
@@ -904,6 +907,11 @@ footer{background:var(--navy);padding:52px 5vw 28px}
           <div class="pf-blurb">One app for 100+ home and business services, from cleaning and repairs to moving, events, rides and courier runs, done by vetted local pros and run by the IEBC AI Workforce.</div>
           <div class="pf-foot"><a class="pf-visit" href="https://www.handledsvc.com" target="_blank" rel="noopener" onclick="event.stopPropagation()">Visit handledsvc.com ↗</a><span class="pf-loc">📍 MI · NY · NJ · NV · WA</span></div>
         </div>
+        <div class="pf-card pf-mini" style="border-top:3px solid #db2777" onclick="showPage('portfolio')">
+          <div class="pf-top"><div class="pf-logo" style="background:#fce7f3">📱</div><div><div class="pf-name">Social Optimize</div><div class="pf-ind">Marketing · Social Media</div></div></div>
+          <div class="pf-blurb">Social media marketing for small businesses.</div>
+          <div class="pf-foot"><a class="pf-visit" href="https://socialoptimize.com" target="_blank" rel="noopener" onclick="event.stopPropagation()">Visit socialoptimize.com ↗</a></div>
+        </div>
       </div>
       <div style="text-align:center;margin-top:30px"><a onclick="showPage('portfolio')" class="btn-navy">See What We Built for Each →</a></div>
     </div>
@@ -1004,6 +1012,11 @@ footer{background:var(--navy);padding:52px 5vw 28px}
           <div class="pf-built-lbl">What IEBC built</div>
           <ul class="pf-built"><li>Instant upfront pricing for every service, with an AI photo check on scope</li><li>Online booking and Stripe checkout with deposits, balances and change orders</li><li>AI dispatch that matches each job to a pro by availability, quality and distance, with photo QA</li><li>Customer and pro mobile app with job offers, plus a Pro Program with instant pay</li><li>Handled Hub command center, run by IEBC AI employees, with referral partners and a sales force</li></ul>
           <div class="pf-foot"><a class="pf-visit" href="https://www.handledsvc.com" target="_blank" rel="noopener">Visit handledsvc.com ↗</a><span class="pf-loc">📍 MI · NY · NJ · NV · WA</span></div>
+        </div>
+        <div class="pf-card" id="pf-socialoptimize" style="border-top:3px solid #db2777">
+          <div class="pf-top"><div class="pf-logo" style="background:#fce7f3">📱</div><div><div class="pf-name">Social Optimize</div><div class="pf-ind">Marketing · Social Media</div></div></div>
+          <div class="pf-blurb">Social media marketing for small businesses.</div>
+          <div class="pf-foot"><a class="pf-visit" href="https://socialoptimize.com" target="_blank" rel="noopener">Visit socialoptimize.com ↗</a></div>
         </div>
       </div>
     </div>
@@ -1520,6 +1533,7 @@ footer{background:var(--navy);padding:52px 5vw 28px}
 </div>
         <div class="ind-card"><span class="ind-emoji">🏆</span><div class="ind-title">Sports Management &amp; NIL</div><div class="ind-desc">Agencies, advisors, and collectives managing athletes, coaches, and NIL deals — we build the system that tracks clients, contracts, deals, and brand partnerships all in one place.</div><ul class="ind-features"><li>Athlete &amp; client roster management (CRM)</li><li>NIL deal tracking from sourcing to close</li><li>Contract vault with e-signature &amp; expiry alerts</li><li>Automated client outreach &amp; follow-up sequences</li><li>Social media content calendar &amp; brand scheduling</li><li>Revenue reporting by client, deal type &amp; sport</li><li>Coach placement &amp; transfer portal pipeline tracker</li></ul><div style="margin-top:18px"><button onclick="openCheckout('starter')" style="background:var(--navy);color:var(--gold2);border:none;border-radius:9px;padding:10px 18px;font-size:.82rem;font-weight:700;cursor:pointer;margin-right:8px">🛒 Buy Now</button><a onclick="showPage('contact');setTimeout(initContactPage,100)" style="font-size:.78rem;color:var(--text3);cursor:pointer">or book a call →</a></div></div>
         <div class="ind-card"><span class="ind-emoji">🏠</span><div class="ind-title">Home &amp; Business Services</div><div class="ind-desc">Cleaning, repair, moving, lawn care and other service companies that run on a network of pros — we build the booking, dispatch and pro management system behind them.</div><ul class="ind-features"><li>Instant upfront pricing &amp; online booking</li><li>Automated dispatch to vetted pros</li><li>Customer &amp; pro mobile app</li><li>Photo QA, payouts &amp; 1099 records</li><li>Referral partner &amp; sales commission tracking</li></ul><a class="ind-pf" onclick="event.stopPropagation();showPage('portfolio');setTimeout(function(){var e=document.getElementById('pf-handled');if(e)e.scrollIntoView({behavior:'smooth',block:'center'})},250)"><span>⭐</span><span><span class="ind-pf-lbl">Portfolio company</span><b>Handled Services LLC</b> · handledsvc.com</span></a><div style="margin-top:18px"><button onclick="openCheckout('growth')" style="background:var(--navy);color:var(--gold2);border:none;border-radius:9px;padding:10px 18px;font-size:.82rem;font-weight:700;cursor:pointer;margin-right:8px">🛒 Buy Now</button><a onclick="showPage('contact');setTimeout(initContactPage,100)" style="font-size:.78rem;color:var(--text3);cursor:pointer">or book a call →</a></div></div>
+        <div class="ind-card"><span class="ind-emoji">📱</span><div class="ind-title">Marketing &amp; Social Media Agencies</div><div class="ind-desc">Agencies and freelancers who manage social media and marketing for other businesses — we build the system that runs clients, content and billing.</div><ul class="ind-features"><li>Client roster &amp; account management (CRM)</li><li>Content calendar &amp; post scheduling by client</li><li>Approvals &amp; client portal</li><li>Retainer invoicing &amp; payment tracking</li><li>Campaign &amp; results reporting</li></ul><a class="ind-pf" onclick="event.stopPropagation();showPage('portfolio');setTimeout(function(){var e=document.getElementById('pf-socialoptimize');if(e)e.scrollIntoView({behavior:'smooth',block:'center'})},250)"><span>⭐</span><span><span class="ind-pf-lbl">Portfolio company</span><b>Social Optimize</b> · socialoptimize.com</span></a><div style="margin-top:18px"><button onclick="openCheckout('starter')" style="background:var(--navy);color:var(--gold2);border:none;border-radius:9px;padding:10px 18px;font-size:.82rem;font-weight:700;cursor:pointer;margin-right:8px">🛒 Buy Now</button><a onclick="showPage('contact');setTimeout(initContactPage,100)" style="font-size:.78rem;color:var(--text3);cursor:pointer">or book a call →</a></div></div>
         <div class="ind-card"><span class="ind-emoji">⚡</span><div class="ind-title">General Small Business</div><div class="ind-desc">Sole proprietors to 100-person LLCs — if your business still runs on spreadsheets and disconnected apps, we have the solution.</div><ul class="ind-features"><li>Client & contact management (CRM)</li><li>Invoice generator & payment tracker</li><li>Job or project tracking board</li><li>Expense logger & P&L summary</li><li>Appointment calendar & booking</li></ul><div style="margin-top:18px"><button onclick="openCheckout('starter')" style="background:var(--navy);color:var(--gold2);border:none;border-radius:9px;padding:10px 18px;font-size:.82rem;font-weight:700;cursor:pointer;margin-right:8px">🛒 Buy Now</button><a onclick="showPage('contact');setTimeout(initContactPage,100)" style="font-size:.78rem;color:var(--text3);cursor:pointer">or book a call →</a></div></div>
       </div>
     </div>
